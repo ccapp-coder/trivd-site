@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Page Not Found | Trivd</title>
+  <meta name="description" content="That page does not exist. Head back to Trivd to play today's Daily Challenge or build a trivia night."/>
+  <meta name="robots" content="noindex"/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2308080F'/><text x='16' y='24' font-family='Georgia' font-size='18' font-weight='bold' fill='%23FFE500' text-anchor='middle'>T</text></svg>"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtqUYLknw.woff2" crossorigin/>
+  <style>
+    @font-face { font-family:'Outfit'; font-style:normal; font-weight:300 800; font-display:swap; src:url(https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtqUYLknw.woff2) format('woff2'); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    :root { --black:#08080F; --purple:#7C3AED; --purple-lt:#9D60F8; --yellow:#FFE500; --white:#FFFFFF; --smoke:#9CA3AF; }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Outfit",system-ui,sans-serif; background:var(--black); color:var(--white); line-height:1.55; min-height:100vh; display:flex; flex-direction:column; }
+    nav { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:0.75rem; padding:0.9rem 1.25rem; background:rgba(8,8,15,0.92); backdrop-filter:blur(14px); border-bottom:1px solid rgba(124,58,237,0.25); }
+    .nav-center { display:flex; align-items:center; gap:0.6rem; text-decoration:none; }
+    .nav-icon { width:34px; height:34px; border-radius:9px; overflow:hidden; flex-shrink:0; }
+    .nav-icon img { width:100%; height:100%; display:block; }
+    .nav-wordmark { font-weight:800; font-size:1.4rem; letter-spacing:-0.02em; color:var(--yellow); text-shadow:0 0 12px rgba(255,229,0,0.6); }
+    .btn-nav { padding:0.5rem 1rem; background:var(--purple); color:#fff; font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; border-radius:100px; white-space:nowrap; }
+    main { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:3rem 1.25rem; }
+    .code { font-weight:800; font-size:clamp(6rem,28vw,11rem); line-height:1; letter-spacing:-0.05em; color:var(--yellow); text-shadow:0 0 32px rgba(255,229,0,0.5); }
+    h1 { font-weight:800; font-size:clamp(1.8rem,6vw,2.8rem); line-height:1.1; letter-spacing:-0.03em; margin:0.75rem 0; }
+    .lead { color:var(--smoke); font-size:1.05rem; max-width:44ch; margin-bottom:1.8rem; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:0.7rem; }
+    .btn { font:inherit; font-weight:700; border:0; border-radius:100px; padding:0.8rem 1.4rem; min-height:48px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; text-align:center; }
+    .btn-yellow { background:var(--yellow); color:var(--black); box-shadow:0 0 22px rgba(255,229,0,0.35); }
+    .btn-ghost { background:transparent; color:var(--white); border:1.5px solid rgba(255,255,255,0.25); }
+    footer { border-top:1px solid rgba(255,255,255,0.08); padding:2rem 1.25rem; text-align:center; font-size:0.85rem; color:var(--smoke); }
+    footer a { color:var(--smoke); margin:0 0.5rem; display:inline-block; padding:0.3rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-center" href="/">
+      <span class="nav-icon"><img src="/img/app-icon-96.webp" alt="Trivd app icon" width="96" height="96"/></span>
+      <span class="nav-wordmark">Trivd</span>
+    </a>
+    <a class="btn-nav" href="/#download">Get the App</a>
+  </nav>
+
+  <main>
+    <p class="code" aria-hidden="true">404</p>
+    <h1>Wrong answer. This page does not exist.</h1>
+    <p class="lead">The link may be old or the address may have a typo. Today's Daily Challenge is still waiting for you.</p>
+    <div class="actions">
+      <a class="btn btn-yellow" href="/#tools">Play the Daily Challenge</a>
+      <a class="btn btn-ghost" href="/">Back to Trivd Home</a>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">Trivd Home</a>
+    <a href="/#tools">Daily Challenge</a>
+    <a href="/faq">FAQ</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="mailto:info@courtrightco.com">Contact</a>
+    <p style="margin-top:0.8rem">&copy; 2026 Courtright Collective LLC</p>
+  </footer>
+</body>
+</html>

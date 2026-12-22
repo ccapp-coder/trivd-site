@@ -3,3 +3,5 @@ compatibility_date = "2025-01-01"
 
 [assets]
 directory = "."
+# Serve 404.html with a real 404 status for any address that does not exist.
+not_found_handling = "404-page"

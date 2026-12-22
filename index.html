@@ -1086,7 +1086,7 @@
       <div class="tool-panel active" id="tool-daily">
         <div class="daily-top">
           <span class="daily-date-chip" id="daily-date-chip">Today's Challenge</span>
-          <span class="daily-streak-chip">🔥 Streak: <span id="daily-streak-num">0</span> days</span>
+          <span class="daily-streak-chip">🔥 Streak: <span id="daily-streak-num">0</span> <span id="daily-streak-unit">days</span></span>
         </div>
         <div id="daily-state-loading" class="spinner-wrap">
           <div class="spinner"></div>
@@ -1474,7 +1474,9 @@ var _dqAnswers  = {};   // {qIndex: answerIndex}
 
 function updateStreakDisplay() {
   var d = getLS('trivd_streak') || {};
-  document.getElementById('daily-streak-num').textContent = d.streak || 0;
+  var n = d.streak || 0;
+  document.getElementById('daily-streak-num').textContent = n;
+  document.getElementById('daily-streak-unit').textContent = n === 1 ? 'day' : 'days';
 }
 
 async function initDaily() {
