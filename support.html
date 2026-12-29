@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Support | Trivd</title>
+  <meta name="description" content="Get help with Trivd: something not working, a wrong answer, Trivd Pro, Trivia Night Generator orders or deleting your account."/>
+  <link rel="canonical" href="https://trivd.courtrightco.com/support"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --black: #08080F; --navy: #13132A; --card: #1A1A2E;
+      --purple: #7C3AED; --purple-lt: #9D60F8;
+      --yellow: #FFE500; --pink: #FF2D92; --green: #22C55E;
+      --muted: #6B7280;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"Outfit",sans-serif;background:var(--black);color:#fff;min-height:100vh;display:flex;flex-direction:column}
+
+    nav{
+      padding:1rem 4rem;background:rgba(8,8,15,0.97);
+      display:flex;align-items:center;justify-content:space-between;
+      border-bottom:1px solid rgba(124,58,237,0.2);
+    }
+    .nav-back{font-size:0.67rem;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:0.5rem;transition:color 0.2s}
+    .nav-back::before{content:"←"}
+    .nav-back:hover{color:var(--yellow)}
+    .nav-wordmark{font-family:"Outfit",sans-serif;font-weight:800;font-size:1.4rem;letter-spacing:-0.02em;color:var(--yellow);text-shadow:0 0 12px rgba(255,229,0,0.5);text-decoration:none}
+
+    main{flex:1;display:flex;justify-content:center;padding:4rem 2rem}
+
+    .card{
+      background:var(--card);border:1px solid rgba(124,58,237,0.2);
+      border-radius:16px;padding:3rem;max-width:640px;width:100%;
+    }
+    .card-icon{font-size:2.5rem;margin-bottom:1.2rem}
+    .card h1{
+      font-family:"Outfit",sans-serif;font-weight:700;font-size:1.6rem;
+      color:#fff;margin-bottom:0.8rem;line-height:1.2;
+    }
+    .card-sub{font-size:0.93rem;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.75;margin-bottom:2rem}
+
+    .steps{display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem}
+    .step{
+      display:flex;gap:1rem;align-items:flex-start;
+      background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.15);
+      border-radius:10px;padding:1.2rem;
+    }
+    .step-num{
+      width:28px;height:28px;border-radius:50%;background:var(--purple);
+      display:flex;align-items:center;justify-content:center;
+      font-size:0.75rem;font-weight:700;flex-shrink:0;
+    }
+    .step-content{}
+    .step-label{font-size:0.85rem;font-weight:600;color:#fff;margin-bottom:0.3rem}
+    .step-detail{font-size:0.82rem;font-weight:300;color:rgba(255,255,255,0.5);line-height:1.6}
+    .step-detail strong{color:var(--yellow);font-weight:500}
+    .step-detail code{
+      background:rgba(255,229,0,0.08);border:1px solid rgba(255,229,0,0.2);
+      border-radius:4px;padding:0.15rem 0.5rem;font-family:monospace;font-size:0.8rem;
+      color:var(--yellow);
+    }
+
+    .mailto-btn{
+      display:block;width:100%;padding:1.1rem;text-align:center;
+      background:var(--purple);color:#fff;text-decoration:none;
+      font-family:"Outfit",sans-serif;font-size:0.85rem;font-weight:700;
+      letter-spacing:0.1em;text-transform:uppercase;border-radius:100px;
+      transition:all 0.2s;box-shadow:0 0 20px rgba(124,58,237,0.3);
+    }
+    .mailto-btn:hover{background:var(--purple-lt);transform:translateY(-1px);box-shadow:0 0 32px rgba(124,58,237,0.5)}
+
+    .note{
+      margin-top:1.5rem;padding:1rem 1.2rem;
+      background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);
+      border-radius:8px;font-size:0.78rem;font-weight:300;
+      color:rgba(255,255,255,0.35);line-height:1.7;
+    }
+
+    footer{background:#050508;padding:2rem 4rem;border-top:1px solid rgba(124,58,237,0.1);text-align:center}
+    .footer-copy{font-size:0.7rem;color:var(--muted);opacity:0.4}
+
+    @media(max-width:600px){
+      nav{padding:1rem 1.5rem}
+      main{padding:3rem 1.2rem}
+      .card{padding:2rem 1.5rem}
+      footer{padding:2rem 1.5rem}
+    }
+  
+    .help{margin:2rem 0 0}
+    .help h2{font-size:1.05rem;font-weight:700;color:#fff;margin:2rem 0 0.5rem}
+    .help p,.help li{font-size:0.93rem;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.75}
+    .help ul{padding-left:1.2rem;margin-top:0.4rem}
+    .help a,.card-sub a{color:var(--yellow)}
+    .help a:hover,.card-sub a:hover{color:#fff}
+    .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem;margin-bottom:0.8rem}
+    .footer-links a{font-size:0.75rem;color:var(--muted);text-decoration:none}
+    .footer-links a:hover{color:var(--yellow)}
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-back" href="/">Trivd</a>
+    <a class="nav-wordmark" href="/">Trivd</a>
+  </nav>
+  <main>
+    <div class="card">
+      <h1>Trivd support</h1>
+      <p class="card-sub">Stuck, found a bug, or think a question got the answer wrong? Email us. A real person on our small team reads every message. A quick look at the <a href="/faq">FAQ</a> might answer it even faster.</p>
+      <a class="mailto-btn" href="mailto:info@courtrightco.com?subject=Trivd%20support">Email info@courtrightco.com</a>
+
+      <div class="help">
+        <h2>Something isn't working</h2>
+        <p>Tell us what happened and what you expected. These help us find it fast:</p>
+        <ul>
+          <li>Your phone model, and iOS or Android version</li>
+          <li>The game mode you were in (Speed Duel, Accuracy, Dare or Chaos)</li>
+          <li>A screenshot, if you can grab one</li>
+        </ul>
+
+        <h2>A question has the wrong answer</h2>
+        <p>Every question is checked before it goes in, but if one slipped through, tell us the topic and the question and we'll review it.</p>
+
+        <h2>Trivd Pro and in-app purchases</h2>
+        <p>Purchases in the app go through Apple or Google, so they handle billing, cancelling and refunds:</p>
+        <ul>
+          <li>iPhone and iPad: <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">your App Store subscriptions</a></li>
+          <li>Android: <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">your Google Play subscriptions</a></li>
+        </ul>
+
+        <h2>Trivia Night Generator orders</h2>
+        <p>Those are paid on this website through Stripe. Email us with the email address you used at checkout and we'll sort it out.</p>
+
+        <h2>Deleting your account</h2>
+        <p>Follow the steps on the <a href="/delete-account">delete account page</a>. If you have Trivd Pro, cancel it in the App Store or Google Play first.</p>
+
+        <h2>Privacy</h2>
+        <p>We don't sell your data, and you can play without an account. The full details are in our <a href="/privacy">privacy policy</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-links">
+      <a href="/">Trivd Home</a>
+      <a href="/faq">FAQ</a>
+      <a href="/support">Support</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </div>
+    <p class="footer-copy">© 2026 Courtright Collective LLC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
